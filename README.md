@@ -1,0 +1,1 @@
+# revert-firefox-theme
